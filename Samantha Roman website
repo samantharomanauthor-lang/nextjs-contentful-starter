@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samantha Roman | Author</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #faf8f6;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin-right: 1rem;
+      text-decoration: none;
+      color: #444;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(to right, #fdfcfb, #e2d1c3);
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: #7b4c2a;
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #5c3620;
+    }
+
+    .section {
+      padding: 4rem 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .book-cover {
+      max-width: 200px;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #fff;
+      margin-top: 3rem;
+      border-top: 1px solid #eee;
+    }
+
+    footer a {
+      margin: 0 0.5rem;
+      text-decoration: none;
+      color: #7b4c2a;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Samantha Roman</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#books">Books</a>
+      <a href="#newsletter">Newsletter</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to My Author World</h2>
+    <p>Christian YA stories of faith, hope, and redemption</p>
+    <a href="https://a.co/d/4U2NdbL" class="btn" target="_blank">Get My Book</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I’m Samantha Roman, author of <em>Butterflies</em>, a Christian YA novel about
+      grief, hope, and redemption. Through my stories, I explore family, faith,
+      and the journey of finding light after loss.
+    </p>
+  </section>
+
+  <section id="books" class="section">
+    <h2>My Book</h2>
+    <img src="https://m.media-amazon.com/images/I/61iT+yQUoRL._SY466_.jpg" alt="Butterflies Book Cover" class="book-cover" />
+    <p><em>Butterflies</em> follows Candy, a teenage girl chasing her dream of
+      becoming a country singer while navigating the grief of losing her father
+      and the challenges of a struggling family.</p>
+    <a href="https://a.co/d/4U2NdbL" class="btn" target="_blank">Buy on Amazon</a>
+  </section>
+
+  <section id="newsletter" class="section">
+    <h2>Join My Newsletter</h2>
+    <p>
+      Be the first to get updates, devotionals, and behind-the-scenes from
+      <em>Butterflies</em> and future books.
+    </p>
+    <a href="https://samanthas-newsletter-14919f.beehiiv.com/" class="btn" target="_blank">Subscribe Here</a>
+  </section>
+
+  <footer>
+    <p>Connect with me:</p>
+    <a href="https://www.instagram.com/samantharomanauthor" target="_blank">Instagram</a> |
+    <a href="https://www.tiktok.com/@samantharomanauthor" target="_blank">TikTok</a>
+    <p>&copy; 2025 Samantha Roman</p>
+  </footer>
+</body>
+</html>
